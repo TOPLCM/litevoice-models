@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "catalog": {
+    "version": "2026-12-10",
+    "file": "models.json",
+    "sha256": "4f9001048734ba36645ae2f2bb26c657374c1e19ca548d4f5ef71db102caada7"
+  },
+  "app": {
+    "latest_version": null,
+    "published_at": null,
+    "notes": null
+  }
+}

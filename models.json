@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "catalog_version": "2026-12-10",
+  "updated_at": "2026-12-10",
+  "models": [
+    {
+      "model": "qwen-audio-3.1-asr-flash-streaming",
+      "aliases": [],
+      "provider": "dashscope",
+      "transports": [
+        {
+          "kind": "dashscope-streaming",
+          "scheme": "wss",
+          "base_url": "wss://dashscope.aliyuncs.com",
+          "path": "/api-ws/v1/inference/",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        },
+        {
+          "kind": "dashscope-streaming",
+          "scheme": "https",
+          "base_url": "https://dashscope.aliyuncs.com",
+          "path": "/api-ws/v1/inference/",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "unknown",
+      "notes": "T2 2026-12-08: 流式 ok，51 字，7.8-8.1s；热词效果未验证",
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "model": "XingChenAGI/XingChenASR-V3.2-Ultra",
+      "aliases": [],
+      "provider": "siliconflow",
+      "transports": [
+        {
+          "kind": "openai-compat",
+          "scheme": "https",
+          "base_url": "https://api.siliconflow.cn/v1",
+          "path": "/audio/transcriptions",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "none",
+      "notes": "T2 2026-12-08: OpenAI 兼容 ok，50 字，5.4s；热词不支持",
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "model": "XingChenAGI/XingChenGSR-V1.0",
+      "aliases": [],
+      "provider": "siliconflow",
+      "transports": [
+        {
+          "kind": "openai-compat",
+          "scheme": "https",
+          "base_url": "https://api.siliconflow.cn/v1",
+          "path": "/audio/transcriptions",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "none",
+      "notes": "T2 2026-12-08: OpenAI 兼容 ok，50 字，4.0s；GSR 能力未单独验证",
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "model": "XingChenAGI/XingChenASR-Diarize-V3.0",
+      "aliases": [],
+      "provider": "siliconflow",
+      "transports": [
+        {
+          "kind": "openai-compat",
+          "scheme": "https",
+          "base_url": "https://api.siliconflow.cn/v1",
+          "path": "/audio/transcriptions",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "none",
+      "notes": "T2 2026-12-08: OpenAI 兼容 ok，47 字，3.6s；说话人分离未单独验证",
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "model": "XingChenAGI/XingChenASR-V3.2",
+      "aliases": [],
+      "provider": "siliconflow",
+      "transports": [
+        {
+          "kind": "openai-compat",
+          "scheme": "https",
+          "base_url": "https://api.siliconflow.cn/v1",
+          "path": "/audio/transcriptions",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "none",
+      "notes": "T2 2026-12-08: OpenAI 兼容 ok，51 字，2.8s；热词不支持",
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "model": "FunAudioLLM/SenseVoiceSmall",
+      "aliases": [],
+      "provider": "siliconflow",
+      "transports": [
+        {
+          "kind": "openai-compat",
+          "scheme": "https",
+          "base_url": "https://api.siliconflow.cn/v1",
+          "path": "/audio/transcriptions",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "none",
+      "notes": "T2 2026-12-08: OpenAI 兼容 ok，52 字，29.5s；延迟偏高",
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "model": "paraformer-v2",
+      "aliases": [],
+      "provider": "dashscope",
+      "transports": [
+        {
+          "kind": "dashscope-filetrans",
+          "scheme": "https",
+          "base_url": "https://dashscope.aliyuncs.com",
+          "path": "",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "unknown",
+      "notes": "T3 2026-12-09: 文件转写通过（19 字，2.2s）；本轮修正 netguard 存储域 allowlist 后可用",
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    {
+      "model": "paraformer-8k-v2",
+      "aliases": [],
+      "provider": "dashscope",
+      "transports": [
+        {
+          "kind": "dashscope-filetrans",
+          "scheme": "https",
+          "base_url": "https://dashscope.aliyuncs.com",
+          "path": "",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "unknown",
+      "notes": "T3 2026-12-09: 文件转写通过（19 字，2.2s）；8k 专用采样率已生效",
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    {
+      "model": "paraformer-realtime-v2",
+      "aliases": [],
+      "provider": "dashscope",
+      "transports": [
+        {
+          "kind": "dashscope-streaming",
+          "scheme": "wss",
+          "base_url": "wss://dashscope.aliyuncs.com",
+          "path": "/api-ws/v1/inference/",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "unknown",
+      "notes": "2026-12-09 曾遇 AllocationQuota.FreeTierOnly（账号免费额度用尽）；2026-12-10 换新 Key 复测通过：专属域名 2,871ms/12 字，公网域名 2,564ms/12 字",
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    {
+      "model": "paraformer-realtime-8k-v2",
+      "aliases": [],
+      "provider": "dashscope",
+      "transports": [
+        {
+          "kind": "dashscope-streaming",
+          "scheme": "wss",
+          "base_url": "wss://dashscope.aliyuncs.com",
+          "path": "/api-ws/v1/inference/",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "unknown",
+      "notes": "2026-12-09 曾遇 AllocationQuota.FreeTierOnly；2026-12-10 换新 Key 复测通过：专属域名 2,463ms/7 字；8k 专用",
+      "status": "verified",
+      "verified_at": "2026-12-10"
+    },
+    {
+      "model": "qwen-audio-3.1-asr-flash",
+      "aliases": [],
+      "provider": "dashscope",
+      "transports": [
+        {
+          "kind": "dashscope-multimodal",
+          "scheme": "https",
+          "base_url": "https://dashscope.aliyuncs.com/api/v1/services/aigc/multimodal-generation/generation",
+          "path": "",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "unknown",
+      "notes": "T2 2026-12-08: 多模态 ok，51 字，2.3s；热词不发送",
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "model": "qwen-audio-3.1-asr-flash-filetrans",
+      "aliases": [],
+      "provider": "dashscope",
+      "transports": [
+        {
+          "kind": "dashscope-filetrans",
+          "scheme": "https",
+          "base_url": "https://dashscope.aliyuncs.com",
+          "path": "",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "unknown",
+      "notes": "T3 2026-12-09: 文件转写通过（19 字，2.2s）；本轮修正 netguard 存储域 allowlist 后可用",
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    {
+      "model": "qwen-audio-3.1-asr-flash-message",
+      "aliases": [],
+      "provider": "dashscope",
+      "transports": [
+        {
+          "kind": "dashscope-streaming",
+          "scheme": "wss",
+          "base_url": "wss://dashscope.aliyuncs.com",
+          "path": "/api-ws/v1/inference/",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "unknown",
+      "notes": "T2 2026-12-08: 流式 ok，54 字，8.3s；热词效果未验证",
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "model": "qwen-audio-3.1-live",
+      "aliases": [],
+      "provider": "dashscope",
+      "transports": [
+        {
+          "kind": "dashscope-live",
+          "scheme": "wss",
+          "base_url": "wss://dashscope.aliyuncs.com/api-ws/v1/live",
+          "path": "",
+          "requires_workspace": true,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "unknown",
+      "notes": "T3 2026-12-09: 业务空间域名实测通过（19 字）；入口 URL model=qwen-audio-3.1-live，session.model=qwen-audio-4.0-realtime-preview，载荷只带 modalities=[text]（turn_detection/delegation 显式取值会被拒）",
+      "status": "verified",
+      "verified_at": "2026-12-09"
+    },
+    {
+      "model": "qwen-audio-3.1-realtime-flash",
+      "aliases": [],
+      "provider": "dashscope",
+      "transports": [
+        {
+          "kind": "dashscope-realtime",
+          "scheme": "wss",
+          "base_url": "wss://dashscope.aliyuncs.com/api-ws/v1/realtime",
+          "path": "",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "unknown",
+      "notes": "T2 2026-12-08: Realtime ok，51 字，3.3s；热词不发送",
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "model": "qwen-audio-3.1-realtime-plus",
+      "aliases": [],
+      "provider": "dashscope",
+      "transports": [
+        {
+          "kind": "dashscope-realtime",
+          "scheme": "wss",
+          "base_url": "wss://dashscope.aliyuncs.com/api-ws/v1/realtime",
+          "path": "",
+          "requires_workspace": false,
+          "max_audio_sec": null
+        }
+      ],
+      "preferred_transport": 0,
+      "hotword": "unknown",
+      "notes": "T2 2026-12-08: Realtime ok，51 字，3.5s；热词不发送",
+      "status": "verified",
+      "verified_at": "2026-12-08"
+    }
+  ]
+}
